@@ -1,0 +1,11 @@
+{
+  "name": "NutriScan AI",
+  "description": "AI-powered nutrition assistant that scans your food and provides personalized advice based on your fitness goals.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "vision",
+    "ai"
+  ]
+}
